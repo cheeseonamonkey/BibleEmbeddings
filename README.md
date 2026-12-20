@@ -137,3 +137,5 @@ See [the measured results and limitations](results/README.md), including the
 paired holdout comparison, model checksum, mistakes, and remaining work.
 
 The model cannot establish historical facts from verses about unrelated events.
+
+<img src="https://cheeseonamonkey.goatcounter.com/count?p=/readme/BibleEmbeddings" alt="">
